@@ -62,7 +62,7 @@ namespace Metodos
             num2 = Convert.ToDouble(Console.ReadLine());
             resultado = num1 + num2;
             Console.WriteLine("El resultado de la suma es: " + resultado);
-            Console.WriteLine("Presione cualquier tecla para salir.");
+            Console.WriteLine("Presione cualquier tecla para continuar");
             Console.ReadKey();
             Console.Clear();
         }
@@ -76,7 +76,7 @@ namespace Metodos
             num2 = Convert.ToDouble(Console.ReadLine());
             resultado = num1 - num2;
             Console.WriteLine("El resultado de la resta es: " + resultado);
-            Console.WriteLine("Presione cualquier tecla para salir.");
+            Console.WriteLine("Presione cualquier tecla para continuar");
             Console.ReadKey();
             Console.Clear();
         }
@@ -89,7 +89,7 @@ namespace Metodos
             num2 = Convert.ToDouble(Console.ReadLine());
             resultado = num1 * num2;
             Console.WriteLine("El resultado de la multiplicación es: " + resultado);
-            Console.WriteLine("Presione cualquier tecla para salir.");
+            Console.WriteLine("Presione cualquier tecla para continuar.");
             Console.ReadKey();
             Console.Clear();
         }
@@ -103,7 +103,7 @@ namespace Metodos
             if(num2 == 0)
             {
                 Console.WriteLine("Error: No se puede dividir entre cero.");
-                Console.WriteLine("Presione cualquier tecla para salir.");
+                Console.WriteLine("Presione cualquier tecla para continuar.");
                 Console.ReadKey();
                 Console.Clear();
                 return;
@@ -111,7 +111,7 @@ namespace Metodos
             
                 resultado = num1 / num2;
                 Console.WriteLine("El resultado de la división es: " + resultado);
-            Console.WriteLine("Presione cualquier tecla para salir.");
+            Console.WriteLine("Presione cualquier tecla para continuar.");
             Console.ReadKey();
             Console.Clear();
 
